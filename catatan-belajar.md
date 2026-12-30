@@ -4,4 +4,5 @@
 - Belajar bahwa render tanpa GPU khusus berjalan jauh lebih lambat, jadi pratinjau perlu memakai kualitas rendah dulu.
 - 28 Desember 2026 — Belajar menjaga konsistensi karakter saat membuat versi anak, remaja, dan dewasa, termasuk ukuran pendampingnya agar tetap sama.
 - 29 Desember 2026 — Belajar bahwa file .gitignore berfungsi mengabaikan file yang tidak perlu masuk repo, misalnya file sementara.
+- 30 Desember 2026 — Belajar perbedaan git fetch dan git pull: fetch hanya mengunduh perubahan dari remote tanpa menggabungkannya ke branch lokal, sedangkan pull mengunduh lalu menggabungkannya.
 
